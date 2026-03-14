@@ -1,0 +1,21 @@
+{
+  "baseUrl": "https://katalon-demo-cura.herokuapp.com/",
+
+  "validUsername": "John Doe",
+  "validPassword": "ThisIsNotAPassword",
+
+  "invalidUsername": "John Doe",
+  "invalidPassword": "WrongPassword",
+
+  "emptyUsername": "",
+  "emptyPassword": "",
+
+  "facility": "Seoul CURA Healthcare Center",
+  "visitDate": "20",
+  "comment": "This is a test appointment using Selenium.",
+
+  "makeAppointmentHeader": "Make Appointment",
+  "loginFailedError": "Login failed! Please ensure the username and password are valid.",
+  "appointmentConfirmation": "Appointment Confirmation",
+  "dateRequiredMessage": "Please fill in this field."
+}
